@@ -1,7 +1,7 @@
 {
     "name": "patrimeo/contracts",
     "description": "Public contracts for Patrimeo core and addons",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "keywords": [
         "Patrimeo",
         "Contracts"
