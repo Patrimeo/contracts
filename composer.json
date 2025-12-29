@@ -1,0 +1,29 @@
+{
+    "name": "patrimeo/contracts",
+    "description": "Public contracts for Patrimeo core and addons",
+    "version": "0.0.1",
+    "keywords": [
+        "Patrimeo",
+        "Contracts"
+    ],
+    "homepage": "https://github.com/Patrimeo/contracts",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Patrimeo",
+            "email": "contact@patrimeo.org",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "filament/filament": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Patrimeo\\Contracts\\": "src/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
